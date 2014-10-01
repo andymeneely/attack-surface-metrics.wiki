@@ -1,6 +1,4 @@
-# HOW TO
-
-## Generate ffmpeg call graph with gprof
+## HOW TO : Generate ffmpeg call graph with gprof
 
 ### Initial setup
 
