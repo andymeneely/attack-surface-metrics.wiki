@@ -16,4 +16,4 @@ make
 
 ### Compiled Binary Location
 
-`/curl/src`
+> /curl/src
