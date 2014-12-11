@@ -10,12 +10,16 @@ git clone https://github.com/bagder/curl.git
 
 ```sh
 ./buildconf
-./configure
+./configure CFLAGS=-pg LDFLAGS=-pg
 make
 ```
 
-### Compiled Binary Location
-
-```
+The compiled binary is located here:
+```sh
 /curl/src
+```
+
+### Generating call graph with cflow
+```sh
+cflow -b -r `find -name "*.c"`
 ```
