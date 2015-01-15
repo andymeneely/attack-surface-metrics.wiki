@@ -26,7 +26,7 @@ cflow -b -r `find -name "*.c"`
 
 ### Generating call graph with gprof
 
-1. cd to /curl/src/.libs/curl
+1. cd to `/curl/src/.libs/curl`
 2. Run curl so the gmon.out file is generated (for a comprehensive call graph, a test suite must be executed here)
 3. Run gprof with:
 
