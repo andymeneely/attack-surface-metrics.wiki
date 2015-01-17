@@ -31,5 +31,5 @@ cflow -b -r `find -name "*.c"`
 3. Run `gprof` with:
 
 ```sh
-gprof -q -b -l -c -z curl > gprof_flat_profile.txt
+gprof -q -b -l -c -z curl > gprof.out.txt
 ```
