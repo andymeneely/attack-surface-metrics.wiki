@@ -33,3 +33,29 @@ cflow -b -r `find -name "*.c"`
 ```sh
 gprof -q -b -l -c -z curl > gprof.out.txt
 ```
+
+### Additional Info
+
+## Diff for ./tests/testcurl.pl
+```
+git diff tests/testcurl.pl
+diff --git a/tests/testcurl.pl b/tests/testcurl.pl
+index 8c804e4..5819b19 100755
+--- a/tests/testcurl.pl
++++ b/tests/testcurl.pl
+@@ -231,12 +231,12 @@ sub mydie($){
+     if ($pwd && $build) {
+       # we have a build directory name, remove the dir
+       logit "removing the $build dir";
+-      rmtree "$pwd/$build";
++      # rmtree "$pwd/$build";
+     }
+     if (-r $buildlog) {
+       # we have a build log output file left, remove it
+       logit "removing the $buildlogname file";
+-      unlink "$buildlog";
++      # unlink "$buildlog";
+     }
+     logit "ENDING HERE"; # last line logged!
+     exit 1;
+```
