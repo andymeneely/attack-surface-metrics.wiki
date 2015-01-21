@@ -36,7 +36,7 @@ gprof -q -b -l -c -z curl > gprof.out.txt
 
 ### Additional Info
 
-## Diff for ./tests/testcurl.pl
+#### Diff for ./tests/testcurl.pl
 ```
 git diff tests/testcurl.pl
 diff --git a/tests/testcurl.pl b/tests/testcurl.pl
