@@ -69,3 +69,10 @@ This will run the test suite and generate a gmon.out file in: `./build-{####}/`
 ```sh
 ./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg" --nogitpull --nocvsup
 ```
+
+#### Obtain the callgraph
+
+1. `cd` to `./build-{####}/`
+2. Run: `gprof -q -b -l -c -z ./src/.libs/curl > gprof.out.txt`
+
+The call graph obtained using this method doesn't seem complete.
