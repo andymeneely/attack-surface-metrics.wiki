@@ -37,6 +37,9 @@ gprof -q -b -l -c -z curl > gprof.out.txt
 ### Additional Info
 
 #### Diff for ./tests/testcurl.pl
+
+With these changes, the build folder created by the test suite wont be deleted when the tests are done. In this build folder, the executable for curl can be found in: `./build-{####}/src/.libs/`
+
 ```
 git diff tests/testcurl.pl
 diff --git a/tests/testcurl.pl b/tests/testcurl.pl
@@ -58,4 +61,11 @@ index 8c804e4..5819b19 100755
      }
      logit "ENDING HERE"; # last line logged!
      exit 1;
+```
+### To run testcurl.pl after previous changes done
+
+This will run the test suite and generate a gmon.out file in: `./build-{####}/`
+
+```sh
+./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg" --nogitpull --nocvsup
 ```
