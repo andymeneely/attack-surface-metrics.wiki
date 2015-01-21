@@ -62,7 +62,7 @@ index 8c804e4..5819b19 100755
      logit "ENDING HERE"; # last line logged!
      exit 1;
 ```
-### To run testcurl.pl after previous changes done
+#### To run testcurl.pl after previous changes done
 
 This will run the test suite and generate a gmon.out file in: `./build-{####}/`
 
