@@ -40,7 +40,7 @@ gprof -q -b -l -c -z curl > gprof.out.txt
 
 With these changes, the build folder created by the test suite wont be deleted when the tests are done. In this build folder, the executable for curl can be found in: `./build-{####}/src/.libs/`
 
-```
+```diff
 git diff tests/testcurl.pl
 diff --git a/tests/testcurl.pl b/tests/testcurl.pl
 index 8c804e4..5819b19 100755
