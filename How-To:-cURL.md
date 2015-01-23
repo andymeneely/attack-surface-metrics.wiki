@@ -70,6 +70,12 @@ This will run the test suite and generate a gmon.out file in: `./build-{####}/`
 ./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg" --nogitpull --nocvsup
 ```
 
+This will run the test suite including unit tests. Running the tests in thin configuration will allow the generation of a bigger call graph.
+
+```sh
+./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg --debug-enabled" --nogitpull --nocvsup
+```
+
 #### Obtain the callgraph
 
 1. `cd` to `./build-{####}/`
