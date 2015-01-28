@@ -78,7 +78,7 @@ This will run the test suite including unit tests. Running the tests in this con
 
 Specific individual tests can be run by providing the test id to the testcurl.pl script. Like this:
 ```sh
-./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg --" --runtestopts="TEST_ID" --nogitpull --nocvsup
+./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg" --runtestopts="TEST_ID" --nogitpull --nocvsup
 ```
 
 
