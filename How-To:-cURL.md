@@ -76,9 +76,15 @@ This will run the test suite including unit tests. Running the tests in this con
 ./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg --debug-enabled" --nogitpull --nocvsup
 ```
 
+Specific individual tests can be run by providing the test id to the testcurl.pl script. Like this:
+```sh
+./tests/testcurl.pl --configure="CFLAGS=-pg LDFLAGS=-pg --" --runtestopts="TEST_ID" --nogitpull --nocvsup
+```
+
+
 #### Obtain the callgraph
 
-1. `cd` to `./build-{####}/`
+1. `cd` to `./build-####/`
 2. Run: `gprof -q -b -l -c -z ./src/.libs/curl > gprof.out.txt`
 
 The call graph obtained using this method doesn't seem complete.
