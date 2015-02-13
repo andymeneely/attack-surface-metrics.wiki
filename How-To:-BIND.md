@@ -28,7 +28,7 @@ place holder
 
 Read "Testing" tab in https://www.isc.org/git/bind_developer/
 
-Before building do:
+Before building, do:
 
 ```sh
 cd bin/tests/system
