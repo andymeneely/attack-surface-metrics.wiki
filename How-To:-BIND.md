@@ -28,7 +28,7 @@ place holder
 
 Read "Testing" tab in https://www.isc.org/git/bind_developer/
 
-Before building, do:
+1. Do:
 
 ```sh
 cd bin/tests/system
@@ -36,7 +36,9 @@ sudo sh ifconfig.sh up
 cd ../../..
 ```
 
-After building, do:
+2. Build
+
+3. Do:
 
 ```sh
 cd bin/tests/system
