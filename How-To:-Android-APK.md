@@ -36,28 +36,19 @@ Executables will be created in `./target/`.
 
 ## Generating the call graph
 
-1. Obtain the APK
-2. Create the dex file from the APK
-3. Create the jar from dex file
-4. Obtain call graph from jar
+#### 1. Obtain the APK
 ```
 http://apps.evozi.com/apk-downloader/
 ```
-
-
-
+#### 2. Create the dex file from the APK
 ```sh
 jar xvf [APK FILE] classes.dex
 ```
-
-
-
+#### 3. Create the jar from dex file
 ```sh
 dex2jar-0.0.9.15/dex2jar.sh classes.dex
 ```
-
-
-
+#### 4. Obtain call graph from jar
 ```sh
 java -jar javacg-0.1-SNAPSHOT-static.jar output/classes_dex2jar.jar > javacg.txt
 ```
