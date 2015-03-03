@@ -45,7 +45,7 @@ http://apps.evozi.com/apk-downloader/
 ### 2. Create the dex file from the APK
 
 ```sh
-jar xvf input/[APK FILE] classes.dex
+jar xvf [APK FILE] classes.dex
 ```
 
 ### 3. Move the classes.dex file to its own folder
