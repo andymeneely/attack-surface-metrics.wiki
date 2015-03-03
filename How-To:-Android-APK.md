@@ -57,5 +57,5 @@ dex2jar-0.0.9.15/dex2jar.sh classes.dex
 ### 4. Obtain call graph from jar
 
 ```sh
-java -jar javacg-0.1-SNAPSHOT-static.jar output/classes_dex2jar.jar
+java -jar javacg-0.1-SNAPSHOT-static.jar output/classes_dex2jar.jar > javacg.txt
 ```
