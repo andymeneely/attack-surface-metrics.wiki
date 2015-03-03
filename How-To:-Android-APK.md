@@ -48,19 +48,13 @@ http://apps.evozi.com/apk-downloader/
 jar xvf [APK FILE] classes.dex
 ```
 
-### 3. Move the classes.dex file to its own folder
+### 3. Create the jar from dex file
 
 ```sh
-mv classes.dex output
+dex2jar-0.0.9.15/dex2jar.sh classes.dex
 ```
 
-### 4. Create the jar from dex file
-
-```sh
-dex2jar-0.0.9.15/dex2jar.sh output/classes.dex
-```
-
-### 5. Obtain call graph from jar
+### 4. Obtain call graph from jar
 
 ```sh
 java -jar javacg-0.1-SNAPSHOT-static.jar output/classes_dex2jar.jar
