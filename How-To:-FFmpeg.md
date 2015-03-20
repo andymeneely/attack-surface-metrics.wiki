@@ -31,8 +31,13 @@
 
 ### Generate call graph
 
-* Generate [flat profile](https://www.cs.utah.edu/dept/old/texinfo/as/gprof.html#SEC5) call graph using [gprof](https://www.cs.utah.edu/dept/old/texinfo/as/gprof.html).
+* Generate [flat profile](https://sourceware.org/binutils/docs/gprof/Flat-Profile.html#Flat-Profile) call graph using [gprof](https://sourceware.org/binutils/docs/gprof/).
   
   ```sh
   gprof -q -b -l -c -z ffmpeg_g > gprof_flat_profile.txt
+  ```
+* Generate call graph using [cflow](http://www.gnu.org/software/cflow/).
+
+  ```sh
+  cflow -b -r `find -name '*.c' -or -name '*.h' | grep -vwE '(tests|doc)'` > cflow.txt
   ```
