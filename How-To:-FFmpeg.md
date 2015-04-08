@@ -34,7 +34,7 @@
 * Generate [flat profile](https://sourceware.org/binutils/docs/gprof/Flat-Profile.html#Flat-Profile) call graph using [gprof](https://sourceware.org/binutils/docs/gprof/).
   
   ```sh
-  gprof -q -b -l -c -z ffmpeg_g > gprof_flat_profile.txt
+  gprof -q -b -l -c -z -L ffmpeg_g > gprof_flat_profile.txt
   ```
 * Generate call graph using [cflow](http://www.gnu.org/software/cflow/).
 
